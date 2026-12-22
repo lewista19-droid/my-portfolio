@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HardWired to Learn (By Stacia) | Tech projects</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+:root{
+  --bg:#f6f2ee; --surface:#ece5de; --text:#1f3336; --muted:#4b6366; --accent:#1f6f78; --accent-text:#ffffff; --line:#d9cfc5;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  --warm:#e0946a; --on-warm:#1f3336; --c1:#8fd6cc; --c2:#bfb0f0; --c3:#f2bf9c;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0d1224; --surface:#151c33; --text:#dde6e4; --muted:#a3b6b4; --accent:#5fd6c8; --warm:#e8a98a; --on-warm:#10201f; --c1:#2f8f8a; --c2:#6a55c4; --c3:#c9804f; --accent-text:#10201f; --line:#304245; color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#0d1224; --surface:#151c33; --text:#dde6e4; --muted:#a3b6b4; --accent:#5fd6c8; --warm:#e8a98a; --on-warm:#10201f; --c1:#2f8f8a; --c2:#6a55c4; --c3:#c9804f; --accent-text:#10201f; --line:#304245; color-scheme:dark;}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Atkinson Hyperlegible",Verdana,Arial,sans-serif;font-size:1.125rem;line-height:1.7}
+main{max-width:44rem;margin:0 auto;padding:0 1.5rem}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+header{padding:4rem 0 3rem}
+h1{font-size:clamp(2rem,6vw,2.75rem);line-height:1.2;margin:0 0 1.25rem}
+h2{font-size:1.5rem;line-height:1.3;margin:0 0 1rem}
+h3{font-size:1.125rem;margin:0 0 .25rem}
+p{margin:0 0 1rem;max-width:62ch}
+.lead{font-size:1.25rem;color:var(--muted)}
+.brand{display:flex;align-items:center;gap:1rem;font-weight:700;font-size:1.25rem;color:var(--accent);margin-bottom:1.5rem}.brand img{border-radius:16px;flex:none}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:.9rem 1.5rem;border-radius:.5rem;text-decoration:none;font-weight:700}
+.btn:hover{filter:brightness(.95)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+ol.steps li{background:var(--surface);border-radius:.75rem;padding:1.25rem 1.5rem;display:grid;grid-template-columns:2.5rem 1fr;gap:1rem;align-items:start}
+ol.steps .n{display:flex;align-items:center;justify-content:center;width:2.5rem;height:2.8rem;background:var(--warm);color:var(--on-warm);font-weight:700;font-size:1.2rem;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.art{display:block;width:100%;max-width:36rem;height:auto;margin:1.5rem 0 2rem}
+ul.plain{list-style:none;padding-left:0}ul.plain li{position:relative;padding-left:1.75rem}ul.plain li::before{content:"";position:absolute;left:0;top:.55em;width:.8rem;height:.9rem;background:var(--warm);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+ol.steps p{margin:0;color:var(--muted)}
+ul.plain{margin:0;padding-left:1.25rem}
+ul.plain li{margin-bottom:.6rem}
+.note{background:var(--surface);border-radius:.75rem;padding:1.25rem 1.5rem}
+a{color:var(--accent)}.btn{color:var(--accent-text)}footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:1rem}
+
+.project{border-top:1px solid var(--line);padding:1.25rem 0}
+.tools{color:var(--muted);font-size:1rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><img src="logo.png" alt="Geometric chrysalis logo" width="72" height="72"><span>HardWired to Learn (By Stacia)</span></div>
+  <h1>Personal & Public Projects</h1>
+  <p class="lead">Engineering, Software, Game Design, Cybersecurity ... & All things Tech & Nerdy!</p>
+  <p><a class="btn" href="#projects">See my projects</a></p>
+  <svg class="art" viewBox="0 0 600 120" role="presentation" aria-hidden="true" focusable="false"><polygon points="89.4,87.0 60.0,104.0 30.6,87.0 30.6,53.0 60.0,36.0 89.4,53.0" fill="var(--c1)" opacity="1"/><polygon points="147.1,49.0 128.0,60.0 108.9,49.0 108.9,27.0 128.0,16.0 147.1,27.0" fill="var(--c3)" opacity="1"/><polygon points="174.2,106.0 150.0,120.0 125.8,106.0 125.8,78.0 150.0,64.0 174.2,78.0" fill="var(--c2)" opacity="0.9"/><polygon points="264.6,80.0 230.0,100.0 195.4,80.0 195.4,40.0 230.0,20.0 264.6,40.0" fill="var(--c3)" opacity="0.9"/><polygon points="325.6,37.0 310.0,46.0 294.4,37.0 294.4,19.0 310.0,10.0 325.6,19.0" fill="var(--c1)" opacity="1"/><polygon points="344.0,103.0 318.0,118.0 292.0,103.0 292.0,73.0 318.0,58.0 344.0,73.0" fill="var(--c1)" opacity="0.9"/><polygon points="429.2,74.0 398.0,92.0 366.8,74.0 366.8,38.0 398.0,20.0 429.2,38.0" fill="var(--c2)" opacity="0.9"/><polygon points="487.3,102.0 470.0,112.0 452.7,102.0 452.7,82.0 470.0,72.0 487.3,82.0" fill="var(--c3)" opacity="1"/><polygon points="508.5,47.0 486.0,60.0 463.5,47.0 463.5,21.0 486.0,8.0 508.5,21.0" fill="var(--c1)" opacity="0.9"/><polygon points="579.7,82.0 552.0,98.0 524.3,82.0 524.3,50.0 552.0,34.0 579.7,50.0" fill="var(--c3)" opacity="0.9"/></svg>
+</header>
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="project">
+    <h3>Project 1 name</h3>
+    <p>One or two sentences: what problem it solves and what you built.</p>
+    <p class="tools">Built with: tool, tool, tool</p>
+    <p><a href="https://github.com/your-username">View the code for project 1</a></p>
+  </article>
+  <article class="project">
+    <h3>Project 2 name</h3>
+    <p>One or two sentences: what problem it solves and what you built.</p>
+    <p class="tools">Built with: tool, tool, tool</p>
+    <p><a href="https://github.com/your-username">View the code for project 2</a></p>
+  </article>
+  <article class="project">
+    <h3>Project 3 name</h3>
+    <p>One or two sentences: what problem it solves and what you built.</p>
+    <p class="tools">Built with: tool, tool, tool</p>
+    <p><a href="https://github.com/your-username">View the code for project 3</a></p>
+  </article>
+</section>
+<section id="about">
+  <h2>About me</h2>
+  <p>I specialize in tutoring children 8-12 utilizing alternative learning tools to help them reach and surpass their learning goals. In my freetime I enjoy challenging myself to learn & build new things, especially in tech.</p>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email me at <a href="mailto:hardwiredtolearnne@gmail.com">hardwiredtolearnne@gmail.com</a>.</p>
+</section>
+</main>
+<footer style="max-width:44rem;margin:0 auto;padding-left:1.5rem;padding-right:1.5rem">© 2026 HardWired to Learn (By Stacia)</footer>
+</body>
+</html>
